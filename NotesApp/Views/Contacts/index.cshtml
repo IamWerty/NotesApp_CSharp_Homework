@@ -1,0 +1,14 @@
+﻿@model IEnumerable<NotesContactsApp.Models.Contact>
+
+<h2>Список контактів</h2>
+
+@foreach (var contact in Model)
+{
+    <div>
+        <h3>@contact.Name</h3>
+        <p><strong>Телефон:</strong> @contact.MobilePhone</p>
+        <p><strong>Email:</strong> @contact.Email</p>
+        <p>@contact.Description</p>
+        <hr />
+    </div>
+}

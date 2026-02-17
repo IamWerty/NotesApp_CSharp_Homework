@@ -1,0 +1,14 @@
+﻿@model IEnumerable<NotesContactsApp.Models.Note>
+
+<h2>Список заміток</h2>
+
+@foreach (var note in Model)
+{
+    <div>
+        <h3>@note.Title</h3>
+        <p>@note.Text</p>
+        <p><strong>Дата:</strong> @note.CreatedAt</p>
+        <p><strong>Теги:</strong> @string.Join(", ", note.Tags)</p>
+        <hr />
+    </div>
+}
